@@ -3,25 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Imprint | Blue Capital and Services</title>
+<title>Imprint — Blue Capital and Services</title>
 <meta name="description" content="Legal information about Blue Capital and Services GmbH.">
 <link rel="canonical" href="https://www.bluecapitalservices.com/imprint">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="preload" href="/assets/fonts/InterTight-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Blue Capital and Services">
-<meta property="og:title" content="Imprint | Blue Capital and Services">
+<meta property="og:title" content="Imprint — Blue Capital and Services">
 <meta property="og:description" content="Legal information about Blue Capital and Services GmbH.">
 <meta property="og:url" content="https://www.bluecapitalservices.com/imprint">
+<meta property="og:image" content="https://www.bluecapitalservices.com/assets/hero.jpg">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap"><a class="brand" href="/">Blue Capital and Services</a>
-<nav aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/acquirer">Acquirer</a></li><li><a href="/criteria">Criteria</a></li><li><a href="/network">Network</a></li><li><a href="/contact">Contact</a></li></ul></nav></div></header>
-<main id="main">
-<section><div class="wrap prose">
+<header class="header">
+<div class="container">
+<a class="logo" href="/" aria-label="Blue Capital and Services, home"><img src="/assets/logo-white.png" alt="Blue Capital &amp; Services" width="1000" height="154"></a>
+<button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="nav" aria-label="Main"><a href="/">Home</a><a href="/acquirer">Acquirer</a><a href="/criteria">Criteria</a><a href="/network">Network</a><a class="pill" href="/contact">Contact</a></nav>
+</div>
+</header>
+<main>
+<section class="dark text-page">
+<div class="container grid"><div class="c3-22">
 <h2>Imprint</h2>
-<dl class="facts">
+<dl>
 <dt>Company</dt><dd>Blue Capital and Services GmbH</dd>
 <dt>Address</dt><dd>Geissbüel 3, 6340 Baar, Switzerland</dd>
 <dt>Email</dt><dd><a href="mailto:info@bluecapitalservices.com">info@bluecapitalservices.com</a></dd>
@@ -33,11 +40,42 @@
 <p>The content of this website is for general information only and does not constitute an offer or investment advice. We take care that the information is correct but give no warranty for its accuracy, completeness or timeliness. We are not responsible for the content of external websites linked from this site.</p>
 <h3>Copyright</h3>
 <p>Texts and design on this website belong to Blue Capital and Services GmbH unless stated otherwise.</p>
-</div></section>
+</div></div>
+</section>
 </main>
-<footer><div class="wrap">
-<div>Blue Capital and Services GmbH<br>Geissbüel 3, 6340 Baar, Switzerland<br><a href="mailto:info@bluecapitalservices.com">info@bluecapitalservices.com</a></div>
-<div><ul><li><a href="/imprint">Imprint</a></li><li><a href="/privacy">Privacy</a></li></ul><p>© 2026 Blue Capital and Services GmbH</p></div>
-</div></footer>
+<footer class="footer">
+<div class="container grid">
+<div class="c1-6"><h4>Blue Capital and Services</h4></div>
+<div class="c14-24">
+<p>Blue Capital and Services GmbH<br>Geissbüel 3<br>6340 Baar, Switzerland</p>
+<p><a href="mailto:info@bluecapitalservices.com">info@bluecapitalservices.com</a></p>
+<p>All Rights Reserved, 2025</p>
+<p class="legal"><a href="/imprint">Imprint</a> &nbsp; <a href="/privacy">Privacy</a></p>
+</div>
+</div>
+</footer>
+<script>
+(function(){
+  var b=document.querySelector('.burger');
+  if(b){b.addEventListener('click',function(){var o=document.body.classList.toggle('menu-open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');});}
+  var ENDPOINT='';
+  document.querySelectorAll('form.form').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(f.querySelector('.hp input').value){return;}
+      var d=new FormData(f);
+      if(!ENDPOINT){
+        var body='Name: '+d.get('firstName')+' '+d.get('lastName')+'\nEmail: '+d.get('email')+'\n\n'+d.get('message');
+        location.href='mailto:info@bluecapitalservices.com?subject='+encodeURIComponent('Website enquiry')+'&body='+encodeURIComponent(body);
+        return;
+      }
+      var btn=f.querySelector('button[type=submit]'); btn.disabled=true;
+      fetch(ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}}).then(function(r){
+        if(r.ok){f.classList.add('sent');}else{btn.disabled=false;alert('Sorry, the message could not be sent. Please email info@bluecapitalservices.com.');}
+      }).catch(function(){btn.disabled=false;alert('Sorry, the message could not be sent. Please email info@bluecapitalservices.com.');});
+    });
+  });
+})();
+</script>
 </body>
 </html>

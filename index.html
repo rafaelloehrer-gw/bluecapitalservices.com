@@ -6,38 +6,99 @@
 <title>Blue Capital and Services</title>
 <meta name="description" content="A private investment vehicle focused on the acquisition and management of a middle market company in Switzerland.">
 <link rel="canonical" href="https://www.bluecapitalservices.com/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="preload" href="/assets/fonts/InterTight-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Blue Capital and Services">
 <meta property="og:title" content="Blue Capital and Services">
 <meta property="og:description" content="A private investment vehicle focused on the acquisition and management of a middle market company in Switzerland.">
 <meta property="og:url" content="https://www.bluecapitalservices.com/">
+<meta property="og:image" content="https://www.bluecapitalservices.com/assets/hero.jpg">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap"><a class="brand" href="/">Blue Capital and Services</a>
-<nav aria-label="Main"><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="/acquirer">Acquirer</a></li><li><a href="/criteria">Criteria</a></li><li><a href="/network">Network</a></li><li><a href="/contact">Contact</a></li></ul></nav></div></header>
-<main id="main">
-<div class="hero"><div class="wrap">
-<h1>A private investment vehicle focused on the acquisition and management of a middle market company in Switzerland</h1>
-<p>We are a strong team planning to acquire your business</p>
-</div></div>
-<section><div class="wrap">
-<h2>Our value proposition</h2>
-<div class="cols">
-<p>Our commitment is solid: we're here for the long haul, acquiring your business to keep it thriving and growing sustainably.</p>
-<p>Our focus extends beyond the immediate gains, we are not looking for a quick exit. Instead, our aim is to acquire your business and run it for the long term.</p>
-<p>We will work closely with the existing team, management and clients, for mutual success and prosperity.</p>
-</div></div></section>
-<section><div class="wrap">
-<h2>Get in touch</h2>
-<p><a class="btn" href="/contact">Contact us</a></p>
-</div></section>
+<header class="header">
+<div class="container">
+<a class="logo" href="/" aria-label="Blue Capital and Services, home"><img src="/assets/logo-white.png" alt="Blue Capital &amp; Services" width="1000" height="154"></a>
+<button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="nav" aria-label="Main"><a href="/" aria-current="page">Home</a><a href="/acquirer">Acquirer</a><a href="/criteria">Criteria</a><a href="/network">Network</a><a class="pill" href="/contact">Contact</a></nav>
+</div>
+</header>
+<main>
+<section class="hero hero-home hero-light">
+<div class="hero-bg"><img src="/assets/hero.jpg" alt="" width="2500" height="1667" fetchpriority="high"></div>
+<div class="container grid">
+<div style="grid-column:2/24">
+<h2 class="center fade"><strong>A private investment vehicle focused on the acquisition and management of a middle market company in Switzerland</strong></h2>
+<p class="center fade">We are a strong team planning to acquire your business</p>
+</div>
+</div>
+</section>
+<section class="section values">
+<div class="container blue center">
+<h4 class="fade"><strong>Our value proposition</strong></h4>
+<h3 class="fade">Our commitment is solid—we're here for the long haul, acquiring your business to keep it thriving and growing sustainably.</h3>
+<h3 class="fade">Our focus extends the immediate gains, we are not looking for a quick exit. Instead, our aim is to acquire your business and run it for the long term.</h3>
+<h3 class="fade">We will work closely with the existing team, management and clients, for mutual success and prosperity.</h3>
+</div>
+</section>
+<section class="dark touch touch-home">
+<div class="container grid">
+<div class="c1-10"><h1 class="fade">Get in touch</h1></div>
+<div class="c14-24"><form class="form" action="mailto:info@bluecapitalservices.com" method="post">
+<div class="fields">
+<fieldset>
+<legend>Name</legend>
+<div class="row">
+<div><label for="fn-btn-outline">First Name<span class="req">(required)</span></label><input id="fn-btn-outline" name="firstName" autocomplete="given-name" required></div>
+<div><label for="ln-btn-outline">Last Name<span class="req">(required)</span></label><input id="ln-btn-outline" name="lastName" autocomplete="family-name" required></div>
+</div>
+</fieldset>
+<label class="big" for="em-btn-outline">Email<span class="req">(required)</span></label>
+<input id="em-btn-outline" name="email" type="email" autocomplete="email" required>
+<label class="big" for="ms-btn-outline">Message<span class="req">(required)</span></label>
+<textarea id="ms-btn-outline" name="message" required></textarea>
+<div class="hp" aria-hidden="true"><input name="_gotcha" tabindex="-1" autocomplete="off"></div>
+<div class="actions center"><button class="btn btn-outline" type="submit">Get in touch</button></div>
+</div>
+<p class="form-done">Thank you!</p>
+</form></div>
+</div>
+</section>
 </main>
-<footer><div class="wrap">
-<div>Blue Capital and Services GmbH<br>Geissbüel 3, 6340 Baar, Switzerland<br><a href="mailto:info@bluecapitalservices.com">info@bluecapitalservices.com</a></div>
-<div><ul><li><a href="/imprint">Imprint</a></li><li><a href="/privacy">Privacy</a></li></ul><p>© 2026 Blue Capital and Services GmbH</p></div>
-</div></footer>
+<footer class="footer">
+<div class="container grid">
+<div class="c1-6"><h4>Blue Capital and Services</h4></div>
+<div class="c14-24">
+<p>Blue Capital and Services GmbH<br>Geissbüel 3<br>6340 Baar, Switzerland</p>
+<p><a href="mailto:info@bluecapitalservices.com">info@bluecapitalservices.com</a></p>
+<p>All Rights Reserved, 2025</p>
+<p class="legal"><a href="/imprint">Imprint</a> &nbsp; <a href="/privacy">Privacy</a></p>
+</div>
+</div>
+</footer>
+<script>
+(function(){
+  var b=document.querySelector('.burger');
+  if(b){b.addEventListener('click',function(){var o=document.body.classList.toggle('menu-open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');});}
+  var ENDPOINT='';
+  document.querySelectorAll('form.form').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(f.querySelector('.hp input').value){return;}
+      var d=new FormData(f);
+      if(!ENDPOINT){
+        var body='Name: '+d.get('firstName')+' '+d.get('lastName')+'\nEmail: '+d.get('email')+'\n\n'+d.get('message');
+        location.href='mailto:info@bluecapitalservices.com?subject='+encodeURIComponent('Website enquiry')+'&body='+encodeURIComponent(body);
+        return;
+      }
+      var btn=f.querySelector('button[type=submit]'); btn.disabled=true;
+      fetch(ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}}).then(function(r){
+        if(r.ok){f.classList.add('sent');}else{btn.disabled=false;alert('Sorry, the message could not be sent. Please email info@bluecapitalservices.com.');}
+      }).catch(function(){btn.disabled=false;alert('Sorry, the message could not be sent. Please email info@bluecapitalservices.com.');});
+    });
+  });
+})();
+</script>
 </body>
 </html>
