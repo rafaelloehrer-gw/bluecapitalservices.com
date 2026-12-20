@@ -113,7 +113,7 @@ p { margin: 0; }
 .criteria-list .icon { grid-column: 7 / 10; justify-self: center; width: 112px; height: 112px; }
 .criteria-list h4 { grid-column: 10 / 18; }
 
-.network-section { padding: calc(184 * var(--px)) 0 calc(251 * var(--px)); }
+.network-section { padding: calc(100 * var(--px)) 0 calc(140 * var(--px)); }
 .accordion { border-top: 2px solid #000; }
 .accordion details { border-bottom: 1px solid #000; }
 .accordion summary {
@@ -136,17 +136,17 @@ p { margin: 0; }
 .form fieldset { border: 0; padding: 0; margin: 0; }
 .form legend { padding: 0; font-size: 12px; font-weight: 600; margin-bottom: 6px; }
 .form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.form label { display: block; font-size: 12px; line-height: 1.6; margin-bottom: 4px; }
-.form label.big { font-size: var(--p); line-height: 1.6; margin: 14px 0 2px; }
+.form label { display: block; font-size: 14px; line-height: 1.6; margin-bottom: 6px; opacity: .9; }
+.form label.big { margin-top: 16px; }
 .form label .req { opacity: .7; font-weight: 400; margin-left: 4px; }
 .form input, .form textarea {
-  width: 100%; border: 0; background: #000; color: #fff; font: inherit; font-size: var(--p);
+  width: 100%; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.1); color: #fff; font: inherit; font-size: var(--p);
   border-radius: 300px; height: 46px; padding: 0 20px; outline: none;
 }
 .form textarea { height: 90px; border-radius: 22px; padding: 12px 20px; resize: vertical; }
-.form input:focus, .form textarea:focus { box-shadow: 0 0 0 1px #fff; }
+.form input:focus, .form textarea:focus { border-color: #fff; background: rgba(255,255,255,.16); }
 .form .hp { position: absolute; left: -5000px; }
-.form .actions { margin-top: 18px; }
+.form .actions { margin-top: 24px; }
 .btn {
   display: inline-block; cursor: pointer; font: inherit; border-radius: 300px; text-decoration: none;
 }
@@ -207,4 +207,15 @@ p { margin: 0; }
   .criteria-list .icon, .criteria-list h4 { grid-column: auto; }
   .contact-page, .text-page { padding-top: 150px; }
   .footer .grid > * + * { margin-top: 24px; }
+}
+
+/* Separator between a dark section and the footer */
+.footer-sep { padding-top: 0; }
+.footer-sep > .container { border-top: 1px solid rgba(255,255,255,.25); padding-top: 64px; }
+.touch h3, .contact-page h3 { font-size: var(--h3); }
+.touch-lead { margin-top: 20px; max-width: 420px; opacity: .9; }
+.touch-lead a { color: #fff; }
+@media (max-width: 767px) {
+  .hero-home h2 { font-size: 36px; line-height: 1.22; }
+  .hero-short h2 { font-size: 40px; }
 }
