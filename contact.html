@@ -28,7 +28,7 @@
 <section class="dark contact-page">
 <div class="container grid">
 <div class="c1-10"><h3 class="fade">Get in touch</h3></div>
-<div class="c14-24"><form class="form" action="mailto:info@bluecapitalservices.com" method="post">
+<div class="c14-24"><form class="form" action="https://formspree.io/f/xdezwkbe" method="post">
 <div class="fields">
 <fieldset>
 <legend>Name</legend>
@@ -64,7 +64,7 @@
 (function(){
   var b=document.querySelector('.burger');
   if(b){b.addEventListener('click',function(){var o=document.body.classList.toggle('menu-open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');});}
-  var ENDPOINT='';
+  var ENDPOINT="https://formspree.io/f/xdezwkbe";
   document.querySelectorAll('form.form').forEach(function(f){
     f.addEventListener('submit',function(e){
       e.preventDefault();
