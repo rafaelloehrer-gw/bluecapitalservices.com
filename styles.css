@@ -87,14 +87,13 @@ p { margin: 0; }
 .hero .container { position: relative; z-index: 1; }
 .hero-home { height: 722px; }
 .hero-home h2 { margin-top: 164px; }
-.hero-home p { margin-top: 93px; color: #eaeaee; }
+.hero-home p { margin-top: 64px; color: #fff; }
 .hero-acquirer { height: 685px; }
 .hero-acquirer h3 { margin-top: 187px; }
 .hero-short { height: 457px; }
 .hero-short h2 { margin-top: 122px; }
 .hero-network { height: 512px; }
 .hero-network h2 { margin-top: 122px; }
-.hero-criteria h2 { color: #eaeaee; }
 
 /* Content sections */
 .section { padding: calc(122 * var(--px)) 0 calc(190 * var(--px)); }
@@ -105,10 +104,10 @@ p { margin: 0; }
 
 .team h3 { margin-bottom: calc(32 * var(--px)); }
 .team p + p { margin-top: calc(16 * var(--px)); }
-.team { padding-bottom: calc(175 * var(--px)); }
+.team { padding-top: calc(100 * var(--px)); padding-bottom: calc(175 * var(--px)); }
 
 .criteria-intro { padding: calc(61 * var(--px)) 0 0; }
-.criteria-list { list-style: none; margin: 0; padding: calc(217 * var(--px)) 0 calc(61 * var(--px)); }
+.criteria-list { list-style: none; margin: 0; padding: calc(100 * var(--px)) 0 calc(122 * var(--px)); }
 .criteria-list li { display: grid; grid-template-columns: repeat(24, 1fr); column-gap: 11px; align-items: center; min-height: 112px; }
 .criteria-list li + li { margin-top: 11px; }
 .criteria-list .icon { grid-column: 7 / 10; justify-self: center; width: 112px; height: 112px; }
@@ -128,25 +127,26 @@ p { margin: 0; }
 
 /* "Get in touch" sections with the form */
 .dark { background: var(--slate); color: #fff; }
-.touch { padding: calc(98 * var(--px)) 0 calc(110 * var(--px)); }
-.touch-home .form { margin-top: calc(35 * var(--px)); }
-.contact-page { padding: calc(220px) 0 calc(120 * var(--px)); }
+.touch { padding: calc(72 * var(--px)) 0 calc(72 * var(--px)); }
+.touch-home .form { margin-top: 0; }
+.touch h3 { margin-top: -0.25em; }
+.contact-page { padding: 190px 0 calc(72 * var(--px)); }
 .contact-page h3 { margin-top: -0.25em; }
 
 .form fieldset { border: 0; padding: 0; margin: 0; }
 .form legend { padding: 0; font-size: 12px; font-weight: 600; margin-bottom: 6px; }
 .form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .form label { display: block; font-size: 12px; line-height: 1.6; margin-bottom: 4px; }
-.form label.big { font-size: var(--p); line-height: 1.84; margin: 20px 0 2px; }
+.form label.big { font-size: var(--p); line-height: 1.6; margin: 14px 0 2px; }
 .form label .req { opacity: .7; font-weight: 400; margin-left: 4px; }
 .form input, .form textarea {
   width: 100%; border: 0; background: #000; color: #fff; font: inherit; font-size: var(--p);
-  border-radius: 300px; height: 54px; padding: 0 20px; outline: none;
+  border-radius: 300px; height: 46px; padding: 0 20px; outline: none;
 }
-.form textarea { height: 100px; border-radius: 22px; padding: 12px 20px; resize: vertical; }
+.form textarea { height: 90px; border-radius: 22px; padding: 12px 20px; resize: vertical; }
 .form input:focus, .form textarea:focus { box-shadow: 0 0 0 1px #fff; }
 .form .hp { position: absolute; left: -5000px; }
-.form .actions { margin-top: 20px; }
+.form .actions { margin-top: 18px; }
 .btn {
   display: inline-block; cursor: pointer; font: inherit; border-radius: 300px; text-decoration: none;
 }
